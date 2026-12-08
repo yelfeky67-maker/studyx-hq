@@ -275,7 +275,7 @@ p.psub{font-size:12px;color:rgba(255,253,248,.6);margin:0 4px 14px}
   border-radius:999px;padding:9px 14px;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 26px rgba(0,0,0,.35)}
 #svFab i{width:8px;height:8px;border-radius:50%;background:var(--mint);display:block}
-#svSheet{position:fixed;inset:0;z-index:80;background:var(--navy3);overflow:auto;-webkit-overflow-scrolling:touch;display:none}
+#svSheet{position:fixed;inset:0;z-index:95;background:var(--navy3);overflow:auto;-webkit-overflow-scrolling:touch;display:none}
 #svSheet.on{display:block}
 #svSheet .sv-close{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:10px 14px 0;
   background:linear-gradient(180deg,var(--navy3) 60%,rgba(11,24,38,0))}
@@ -284,6 +284,8 @@ p.psub{font-size:12px;color:rgba(255,253,248,.6);margin:0 4px 14px}
 
 .sv-cards{display:block}
 @media(min-width:760px){.sv-cards{display:grid;grid-template-columns:1fr 1fr;gap:11px;align-items:start}.sv-card{margin:0}}
+
+#svSheet.on ~ .fblite,#svSheet.on ~ #svFab{display:none!important}
 
 .fbgo{display:inline-block;margin:12px 0 0;text-decoration:none;font-weight:800;font-size:13px;color:#0b1826;background:linear-gradient(135deg,#76c8b9,#a7f0d8);padding:12px 20px;border-radius:14px}
 .fblite{top:auto!important;bottom:calc(86px + env(safe-area-inset-bottom))!important;inset-inline-start:auto!important;inset-inline-end:10px!important}
