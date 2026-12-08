@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "brand": "Study X",
+  "tagline": "المقر الافتراضي · الشغل الحقيقي",
+  "updated": "2026-12-09T01:00:00+02:00",
+  "updated_label": "٩ ديسمبر ٢٠٢٦ · ١:٠٠ ص",
+  "roles": [
+    {
+      "id": "tiktok",
+      "name": "تيك توك",
+      "color": "#a7f0d8",
+      "does": "فيديوهات قصيرة للمنتجات على حساب study.x26",
+      "state": "نشط",
+      "last": {
+        "title": "٣ فيديوهات نزلت الليلة على الحساب",
+        "url": "https://www.tiktok.com/@study.x26",
+        "at_label": "٨ ديسمبر ٢٠٢٦ · بالليل",
+        "verified": "live"
+      },
+      "links": [
+        {
+          "label": "الحساب",
+          "url": "https://www.tiktok.com/@study.x26",
+          "verified": "live"
+        },
+        {
+          "label": "فيديو ١",
+          "url": "https://www.tiktok.com/@study.x26/video/7717032866172898566",
+          "verified": "live"
+        },
+        {
+          "label": "فيديو ٢",
+          "url": "https://www.tiktok.com/@study.x26/video/7716994462685121813",
+          "verified": "live"
+        },
+        {
+          "label": "فيديو ٣",
+          "url": "https://www.tiktok.com/@study.x26/video/7716920128423726357",
+          "verified": "live"
+        }
+      ],
+      "blocked": [],
+      "waiting": [],
+      "note": ""
+    },
+    {
+      "id": "facebook",
+      "name": "فيسبوك",
+      "color": "#8fb4ff",
+      "does": "بوستات الصفحة والرد على التعليقات والرسائل",
+      "state": "نشط",
+      "last": {
+        "title": "الصفحة منشورة باسم Study X",
+        "url": "https://www.facebook.com/people/Study-X/61595095026843/",
+        "at_label": "اتأكدنا منها ٩ ديسمبر ٢٠٢٦",
+        "verified": "live"
+      },
+      "links": [
+        {
+          "label": "الصفحة",
+          "url": "https://www.facebook.com/people/Study-X/61595095026843/",
+          "verified": "live"
+        }
+      ],
+      "blocked": [],
+      "waiting": [
+        {
+          "what": "مفيش بوستات مؤكدة على الصفحة — محتاجين تأكيد من يوسف"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "instagram",
+      "name": "إنستجرام",
+      "color": "#ffb0c8",
+      "does": "ريلز وستوريز وهايلايت المنتجات",
+      "state": "نشط",
+      "last": {
+        "title": "حساب studyx.eg موجود وبيفتح",
+        "url": "https://www.instagram.com/studyx.eg/",
+        "at_label": "اتأكدنا منه ٩ ديسمبر ٢٠٢٦",
+        "verified": "live"
+      },
+      "links": [
+        {
+          "label": "الحساب",
+          "url": "https://www.instagram.com/studyx.eg/",
+          "verified": "live"
+        }
+      ],
+      "blocked": [],
+      "waiting": [
+        {
+          "what": "محتوى البروفايل (بوستات/ريلز) غير مؤكد"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "site",
+      "name": "الموقع",
+      "color": "#7fd4ff",
+      "does": "المتجر على Manus وصفحات المنتجات والعروض",
+      "state": "نشط",
+      "last": {
+        "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
+        "url": "https://studyx-mprdkqu6.manus.space",
+        "at_label": "اتأكدنا منه ٩ ديسمبر ٢٠٢٦",
+        "verified": "live"
+      },
+      "links": [
+        {
+          "label": "المتجر (Manus)",
+          "url": "https://studyx-mprdkqu6.manus.space",
+          "verified": "live"
+        },
+        {
+          "label": "المقر الافتراضي (GitHub)",
+          "url": "https://yelfeky67-maker.github.io/studyx-hq/",
+          "verified": "live"
+        }
+      ],
+      "blocked": [],
+      "waiting": [],
+      "note": ""
+    },
+    {
+      "id": "support",
+      "name": "خدمة العملاء",
+      "color": "#f7c1d9",
+      "does": "الرد على واتساب والمكالمات ومتابعة الأوردرات",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش محادثات عملاء متسجلة عندنا، فمفيش مخرج حقيقي أعرضه هنا."
+    },
+    {
+      "id": "sales",
+      "name": "المبيعات",
+      "color": "#ffd48a",
+      "does": "تأكيد الأوردرات ومتابعة العملاء",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش أوردرات أو عملاء متسجلين في النظام."
+    },
+    {
+      "id": "logistics",
+      "name": "الشحن",
+      "color": "#8fe0c4",
+      "does": "تجهيز الشحنات وتسليم المحافظات",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش شحنات متسجلة، فمفيش حاجة حقيقية أتابعها."
+    },
+    {
+      "id": "stock",
+      "name": "المخزون",
+      "color": "#d9c7a3",
+      "does": "جرد الكميات وتشكيلات المنتجات",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش جرد أو كميات متسجلة."
+    },
+    {
+      "id": "design",
+      "name": "التصميم",
+      "color": "#9fb8ff",
+      "does": "صور المنتجات والعروض والبانرات",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش تصميمات منشورة باسم الشركة."
+    },
+    {
+      "id": "marketing",
+      "name": "التسويق",
+      "color": "#76c8b9",
+      "does": "خطة المحتوى والحملات وقياس النتايج",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش حملة متسجلة بنتايج."
+    },
+    {
+      "id": "accounting",
+      "name": "المحاسبة",
+      "color": "#c9b8ff",
+      "does": "الفواتير والتحصيل وأرباح العروض",
+      "state": "لم يبدأ",
+      "last": null,
+      "links": [],
+      "blocked": [],
+      "waiting": [],
+      "note": "لسه مفيش فواتير أو تحصيل متسجل."
+    },
+    {
+      "id": "manager",
+      "name": "الإدارة",
+      "color": "#f5ae74",
+      "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
+      "state": "نشط",
+      "last": {
+        "title": "المقر الافتراضي (نسخة الشغل الحقيقي) اتنشر على GitHub Pages",
+        "url": "https://yelfeky67-maker.github.io/studyx-hq/",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ١٢:٤٠ ص",
+        "verified": "live"
+      },
+      "links": [
+        {
+          "label": "المقر على GitHub",
+          "url": "https://yelfeky67-maker.github.io/studyx-hq/",
+          "verified": "live"
+        }
+      ],
+      "blocked": [],
+      "waiting": [],
+      "note": ""
+    }
+  ]
+}
