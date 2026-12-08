@@ -1,70 +1,254 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0b1826" />
 <title>Study X — المقر الافتراضي</title>
 <style>
-:root{--navy:#102235;--navy2:#16293d;--navy3:#0b1826;--mint:#76c8b9;--peach:#f5ae74;--cream:#fffdf8}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--navy3);color:var(--cream);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-body{padding:16px 14px calc(28px + env(safe-area-inset-bottom));line-height:1.6}
-header{display:flex;align-items:baseline;gap:9px;margin-bottom:6px}
-header b{font-size:19px;letter-spacing:.6px}
-header span{font-size:11px;color:var(--mint);font-weight:700}
-.sub{font-size:11.5px;color:#9fb3c4;margin:0 0 14px}
-.note{font-size:12.5px;line-height:1.85;color:#cfe3ee;background:rgba(118,200,185,.10);border:1px solid rgba(118,200,185,.30);border-radius:14px;padding:11px 13px;margin:0 0 16px}
-.stats{display:flex;gap:8px;margin:0 0 16px;flex-wrap:wrap}
-.st{flex:1;min-width:90px;background:var(--navy2);border:1px solid rgba(255,253,248,.10);border-radius:14px;padding:10px;text-align:center}
-.st b{display:block;font-size:20px;color:var(--mint)}
-.st small{font-size:10.5px;color:#9fb3c4}
-h2{font-size:14px;margin:18px 0 9px;color:var(--peach)}
-.c{background:var(--navy2);border:1px solid rgba(255,253,248,.10);border-radius:14px;padding:10px 12px;margin-bottom:8px}
-.c b{display:block;font-size:13.5px}
-.c small{display:block;font-size:11px;color:rgba(255,253,248,.62)}
-select{margin-top:7px;width:100%;background:var(--navy3);color:var(--cream);border:1px solid rgba(255,253,248,.18);border-radius:10px;padding:8px;font-family:inherit;font-size:12px}
-a.go{display:block;text-align:center;margin:20px 0 0;padding:13px;border-radius:14px;background:var(--mint);color:#0b1826;font-weight:800;font-size:13px;text-decoration:none}
-a.lite{display:block;text-align:center;margin:10px 0 0;font-size:11.5px;color:#9fb3c4}
-</style></head>
-<body>
-<header><b>Study X</b><span>المقر الافتراضي · HQ</span></header>
-<p class="sub">نسخة خفيفة تشتغل على أي متصفح</p>
-<p class="note">دي النسخة الخفيفة من المقر: الفريق والمهام والإعدادات كلها هنا، وبتتحفظ على جهازك. لو فتحتها من لابتوب بمتصفح بيدعم 3D هتتحول تلقائي للمكتب ثلاثي الأبعاد، وتقدر ترجع هنا في أي وقت من الزرار اللي تحت.</p>
-<div class="stats">
-  <div class="st"><b id="s1">19</b><small>مهام مفتوحة</small></div>
-  <div class="st"><b id="s2">4</b><small>متأخرة</small></div>
-  <div class="st"><b id="s3">12</b><small>فريق</small></div>
+html,body{margin:0;min-height:100%;background:#0b1826}
+body{background:
+  radial-gradient(120% 60% at 50% 0%,rgba(22,41,61,.95) 0%,rgba(11,24,38,1) 62%),
+  radial-gradient(80% 50% at 100% 100%,rgba(118,200,185,.10) 0%,rgba(11,24,38,0) 70%)}
+/* Study X — status view (shared by index.html and 3d.html) */
+.sv-root{--navy:#102235;--navy2:#16293d;--navy3:#0b1826;--mint:#76c8b9;--peach:#f5ae74;--cream:#fffdf8;
+  --line:rgba(118,200,185,.22);--glass:rgba(13,29,44,.86);
+  font-family:"Tajawal","Cairo","Noto Kufi Arabic","Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;
+  color:var(--cream);direction:rtl;-webkit-text-size-adjust:100%}
+.sv-root *{box-sizing:border-box}
+.sv-wrap{max-width:760px;margin:0 auto;padding:0 14px}
+.sv-head{display:flex;align-items:center;gap:11px;padding:calc(16px + env(safe-area-inset-top)) 0 12px}
+.sv-logo{width:44px;height:44px;border-radius:13px;flex:0 0 auto;background:var(--navy2);border:1px solid var(--line);padding:5px}
+.sv-brand b{display:block;font-size:17px;letter-spacing:.4px;line-height:1.2}
+.sv-brand span{display:block;font-size:11.5px;color:var(--mint);font-weight:700;margin-top:2px}
+.sv-live{margin-inline-start:auto;font-size:10.5px;font-weight:700;padding:6px 10px;border-radius:999px;
+  background:rgba(118,200,185,.14);border:1px solid var(--line);color:var(--mint);white-space:nowrap}
+.sv-note{font-size:12px;line-height:1.85;border-radius:14px;padding:10px 13px;margin:0 0 14px;
+  background:rgba(118,200,185,.08);border:1px solid var(--line);color:#cfe3ee}
+.sv-note.warn{background:rgba(245,174,116,.11);border-color:rgba(245,174,116,.38);color:#ffe3c9}
+.sv-note b{color:var(--cream)}
+.sv-stats{display:flex;gap:8px;margin:0 0 16px}
+.sv-stat{flex:1;background:var(--navy2);border:1px solid rgba(255,253,248,.09);border-radius:15px;padding:10px 8px;text-align:center}
+.sv-stat b{display:block;font-size:19px;color:var(--mint);line-height:1.2}
+.sv-stat.warn b{color:var(--peach)}
+.sv-stat span{display:block;font-size:10.5px;color:rgba(255,253,248,.6);margin-top:3px}
+.sv-card{background:linear-gradient(180deg,rgba(22,41,61,.96),rgba(18,34,51,.96));
+  border:1px solid rgba(255,253,248,.09);border-radius:18px;padding:13px 14px;margin:0 0 11px;position:relative;overflow:hidden}
+.sv-card::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;background:var(--sv-c,var(--mint));opacity:.85}
+.sv-card.idle{background:rgba(18,34,51,.55);border-style:dashed;border-color:rgba(255,253,248,.13)}
+.sv-card.idle::before{opacity:.35}
+.sv-top{display:flex;align-items:center;gap:9px}
+.sv-dot{width:9px;height:9px;border-radius:50%;background:var(--sv-c,var(--mint));flex:0 0 auto;
+  box-shadow:0 0 0 4px rgba(118,200,185,.12)}
+.sv-card.idle .sv-dot{background:#5b7086;box-shadow:none}
+.sv-name{font-size:15px;font-weight:800;letter-spacing:.2px}
+.sv-chip{margin-inline-start:auto;font-size:10px;font-weight:700;padding:4px 9px;border-radius:999px;
+  background:rgba(118,200,185,.16);color:var(--mint);border:1px solid rgba(118,200,185,.3);white-space:nowrap}
+.sv-chip.idle{background:rgba(255,253,248,.06);color:rgba(255,253,248,.5);border-color:rgba(255,253,248,.14)}
+.sv-does{font-size:12px;color:rgba(255,253,248,.62);line-height:1.7;margin:7px 0 0}
+.sv-last{margin:10px 0 0;background:rgba(255,253,248,.045);border:1px solid rgba(255,253,248,.08);
+  border-radius:13px;padding:10px 11px}
+.sv-last .lb{font-size:9.5px;font-weight:700;letter-spacing:.6px;color:var(--mint);opacity:.9}
+.sv-last .tt{font-size:13.5px;font-weight:700;line-height:1.65;margin:5px 0 0}
+.sv-last .mt{display:flex;align-items:center;gap:8px;margin-top:7px;flex-wrap:wrap}
+.sv-last .at{font-size:10.5px;color:rgba(255,253,248,.5)}
+.sv-open{font-size:11px;font-weight:800;text-decoration:none;color:var(--navy3);background:var(--mint);
+  padding:6px 12px;border-radius:999px;display:inline-block}
+.sv-open.peach{background:var(--peach)}
+.sv-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.sv-link{font-size:11px;text-decoration:none;color:#cfe3ee;background:rgba(255,253,248,.06);
+  border:1px solid rgba(255,253,248,.14);border-radius:999px;padding:5px 10px}
+.sv-flag{margin-top:9px;font-size:11.5px;line-height:1.75;border-radius:11px;padding:8px 10px;
+  background:rgba(245,174,116,.12);border:1px solid rgba(245,174,116,.32);color:#ffe0c4}
+.sv-flag b{color:#ffd0a6;font-weight:800}
+.sv-empty{margin-top:9px;font-size:12px;line-height:1.8;color:rgba(255,253,248,.55)}
+.sv-foot{padding:14px 0 calc(30px + env(safe-area-inset-bottom));text-align:center;font-size:10.5px;
+  color:rgba(255,253,248,.35);line-height:1.9}
+.sv-btn3d{display:inline-block;margin:14px auto 0;text-decoration:none;font-weight:800;font-size:13px;
+  color:var(--navy3);background:linear-gradient(135deg,var(--mint),#a7f0d8);padding:12px 22px;border-radius:15px}
+/* overlay for the 3D page */
+#svFab{position:fixed;inset-inline-start:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;
+  display:flex;align-items:center;gap:7px;background:var(--glass);border:1px solid var(--line);color:var(--cream);
+  border-radius:999px;padding:9px 14px;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 26px rgba(0,0,0,.35)}
+#svFab i{width:8px;height:8px;border-radius:50%;background:var(--mint);display:block}
+#svSheet{position:fixed;inset:0;z-index:95;background:var(--navy3);overflow:auto;-webkit-overflow-scrolling:touch;display:none}
+#svSheet.on{display:block}
+#svSheet .sv-close{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:10px 14px 0;
+  background:linear-gradient(180deg,var(--navy3) 60%,rgba(11,24,38,0))}
+#svSheet .sv-close button{background:rgba(255,253,248,.08);border:1px solid rgba(255,253,248,.18);color:var(--cream);
+  width:36px;height:36px;border-radius:12px;font-size:15px;cursor:pointer;font-family:inherit}
+
+.sv-cards{display:block}
+@media(min-width:760px){.sv-cards{display:grid;grid-template-columns:1fr 1fr;gap:11px;align-items:start}.sv-card{margin:0}}
+</style>
+</head>
+<body class="sv-root">
+<div class="sv-wrap">
+<header class="sv-head"><svg class="sv-logo" viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="58" fill="#102235"/><path d="M76 86c18-17 40-25 63-25 25 0 41 9 41 25 0 13-10 20-30 25l-37 9c-19 5-29 14-29 29 0 20 20 31 52 31 24 0 45-7 61-20" fill="none" stroke="#76c8b9" stroke-width="14" stroke-linecap="round"/><path d="M86 176 171 80M171 176 86 80" stroke="#f5ae74" stroke-width="13" stroke-linecap="round"/></svg><div class="sv-brand"><b>Study X</b><span>المقر الافتراضي · الشغل الحقيقي</span></div><span class="sv-live" id="svLive">…</span></header>
+<div id="svRoot"></div>
+<a class="sv-btn3d" id="sv3dBtn" href="3d.html" hidden>ادخل المكتب 3D</a>
+<div class="sv-foot">كل الأرقام والمخرجات بتتقرا من <b>status.json</b> على الريبو — بتتحدث من غير ما نلمس الصفحة<br>Study X · VIRTUAL HQ</div>
 </div>
-<h2>الفريق</h2>
-<div id="teamList"><div class="c"><b>مدير</b><small>الإدارة · متاح</small></div><div class="c"><b>تسويق</b><small>التسويق · متاح</small></div><div class="c"><b>تصميم</b><small>التصميم · متاح</small></div><div class="c"><b>خدمة عملاء</b><small>خدمة العملاء · متاح</small></div><div class="c"><b>مبيعات</b><small>المبيعات · متاح</small></div><div class="c"><b>شحن وتوصيل</b><small>الشحن والتوصيل · متاح</small></div><div class="c"><b>محاسبة</b><small>المحاسبة · متاح</small></div><div class="c"><b>تطوير الموقع</b><small>تطوير الموقع · متاح</small></div><div class="c"><b>مسؤول فيسبوك</b><small>صفحة الفيسبوك · متاح</small></div><div class="c"><b>مسؤول إنستجرام</b><small>إنستجرام · متاح</small></div><div class="c"><b>مسؤول تيك توك</b><small>تيك توك · متاح</small></div><div class="c"><b>المخزون</b><small>المخزون · متاح</small></div></div>
-<h2>المهام</h2>
-<div id="taskList"><div class="c"><b>مراجعة أرباح الأسبوع</b><small>مدير · قيد التنفيذ</small></div><div class="c"><b>متابعة عرض R50i + باور بانك</b><small>مدير · بانتظار المراجعة</small></div><div class="c"><b>خطة عروض الشهر الجاي</b><small>تسويق · جديدة</small></div><div class="c"><b>حملة العروض الأسبوعية</b><small>تسويق · قيد التنفيذ</small></div><div class="c"><b>تنضيف صور المنتجات الجديدة</b><small>تصميم · بانتظار المراجعة</small></div><div class="c"><b>الرد على استفسارات واتساب</b><small>خدمة عملاء · قيد التنفيذ</small></div><div class="c"><b>تأكيد أوردرات النهاردة</b><small>مبيعات · قيد التنفيذ</small></div><div class="c"><b>تجهيز شحنات المحافظات</b><small>شحن وتوصيل · جديدة</small></div><div class="c"><b>مطابقة تحصيل إنستاباي</b><small>محاسبة · جديدة</small></div><div class="c"><b>بوستات الصفحة</b><small>مسؤول فيسبوك · قيد التنفيذ</small></div><div class="c"><b>ريلز وستوريز</b><small>مسؤول إنستجرام · جديدة</small></div><div class="c"><b>فيديوهات المنتجات</b><small>مسؤول تيك توك · جديدة</small></div></div>
-<a class="go" id="go3d" href="/3d.html">ادخل المكتب 3D</a>
-<a class="lite" href="/3d.html">نسخة 3D</a>
+<script>window.__HQ_STATUS_FALLBACK__={"schema": 1, "brand": "Study X", "tagline": "المقر الافتراضي · الشغل الحقيقي", "updated": "2026-12-09T01:00:00+02:00", "updated_label": "٩ ديسمبر ٢٠٢٦ · ١:٠٠ ص", "roles": [{"id": "tiktok", "name": "تيك توك", "color": "#a7f0d8", "does": "فيديوهات قصيرة للمنتجات على حساب study.x26", "state": "نشط", "last": {"title": "٣ فيديوهات نزلت الليلة على الحساب", "url": "https://www.tiktok.com/@study.x26", "at_label": "٨ ديسمبر ٢٠٢٦ · بالليل", "verified": "live"}, "links": [{"label": "الحساب", "url": "https://www.tiktok.com/@study.x26", "verified": "live"}, {"label": "فيديو ١", "url": "https://www.tiktok.com/@study.x26/video/7717032866172898566", "verified": "live"}, {"label": "فيديو ٢", "url": "https://www.tiktok.com/@study.x26/video/7716994462685121813", "verified": "live"}, {"label": "فيديو ٣", "url": "https://www.tiktok.com/@study.x26/video/7716920128423726357", "verified": "live"}], "blocked": [], "waiting": [], "note": ""}, {"id": "facebook", "name": "فيسبوك", "color": "#8fb4ff", "does": "بوستات الصفحة والرد على التعليقات والرسائل", "state": "نشط", "last": {"title": "الصفحة منشورة باسم Study X", "url": "https://www.facebook.com/people/Study-X/61595095026843/", "at_label": "اتأكدنا منها ٩ ديسمبر ٢٠٢٦", "verified": "live"}, "links": [{"label": "الصفحة", "url": "https://www.facebook.com/people/Study-X/61595095026843/", "verified": "live"}], "blocked": [], "waiting": [{"what": "مفيش بوستات مؤكدة على الصفحة — محتاجين تأكيد من يوسف"}], "note": ""}, {"id": "instagram", "name": "إنستجرام", "color": "#ffb0c8", "does": "ريلز وستوريز وهايلايت المنتجات", "state": "نشط", "last": {"title": "حساب studyx.eg موجود وبيفتح", "url": "https://www.instagram.com/studyx.eg/", "at_label": "اتأكدنا منه ٩ ديسمبر ٢٠٢٦", "verified": "live"}, "links": [{"label": "الحساب", "url": "https://www.instagram.com/studyx.eg/", "verified": "live"}], "blocked": [], "waiting": [{"what": "محتوى البروفايل (بوستات/ريلز) غير مؤكد"}], "note": ""}, {"id": "site", "name": "الموقع", "color": "#7fd4ff", "does": "المتجر على Manus وصفحات المنتجات والعروض", "state": "نشط", "last": {"title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية", "url": "https://studyx-mprdkqu6.manus.space", "at_label": "اتأكدنا منه ٩ ديسمبر ٢٠٢٦", "verified": "live"}, "links": [{"label": "المتجر (Manus)", "url": "https://studyx-mprdkqu6.manus.space", "verified": "live"}, {"label": "المقر الافتراضي (GitHub)", "url": "https://yelfeky67-maker.github.io/studyx-hq/", "verified": "live"}], "blocked": [], "waiting": [], "note": ""}, {"id": "support", "name": "خدمة العملاء", "color": "#f7c1d9", "does": "الرد على واتساب والمكالمات ومتابعة الأوردرات", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش محادثات عملاء متسجلة عندنا، فمفيش مخرج حقيقي أعرضه هنا."}, {"id": "sales", "name": "المبيعات", "color": "#ffd48a", "does": "تأكيد الأوردرات ومتابعة العملاء", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش أوردرات أو عملاء متسجلين في النظام."}, {"id": "logistics", "name": "الشحن", "color": "#8fe0c4", "does": "تجهيز الشحنات وتسليم المحافظات", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش شحنات متسجلة، فمفيش حاجة حقيقية أتابعها."}, {"id": "stock", "name": "المخزون", "color": "#d9c7a3", "does": "جرد الكميات وتشكيلات المنتجات", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش جرد أو كميات متسجلة."}, {"id": "design", "name": "التصميم", "color": "#9fb8ff", "does": "صور المنتجات والعروض والبانرات", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش تصميمات منشورة باسم الشركة."}, {"id": "marketing", "name": "التسويق", "color": "#76c8b9", "does": "خطة المحتوى والحملات وقياس النتايج", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش حملة متسجلة بنتايج."}, {"id": "accounting", "name": "المحاسبة", "color": "#c9b8ff", "does": "الفواتير والتحصيل وأرباح العروض", "state": "لم يبدأ", "last": null, "links": [], "blocked": [], "waiting": [], "note": "لسه مفيش فواتير أو تحصيل متسجل."}, {"id": "manager", "name": "الإدارة", "color": "#f5ae74", "does": "أولويات الأسبوع ومتابعة أرقام الشغل", "state": "نشط", "last": {"title": "المقر الافتراضي (نسخة الشغل الحقيقي) اتنشر على GitHub Pages", "url": "https://yelfeky67-maker.github.io/studyx-hq/", "at_label": "٩ ديسمبر ٢٠٢٦ · ١٢:٤٠ ص", "verified": "live"}, "links": [{"label": "المقر على GitHub", "url": "https://yelfeky67-maker.github.io/studyx-hq/", "verified": "live"}], "blocked": [], "waiting": [], "note": ""}]};</script>
+<script>
+/* Study X — loads status.json before the app boots.
+   Order: live status.json -> last copy saved on this device -> copy embedded in the page.
+   The page always renders something; it never comes up blank. */
+(function(){
+  var CACHE='studyx-status-cache-v1';
+  var data=null, source='embedded', cachedAt=null;
+  try{
+    var xhr=new XMLHttpRequest();
+    xhr.open('GET','status.json?_='+Date.now(),false);
+    xhr.send(null);
+    if(xhr.status>=200&&xhr.status<300){
+      var j=JSON.parse(xhr.responseText);
+      if(j&&j.roles&&j.roles.length){data=j;source='live';}
+    }
+  }catch(e){}
+  if(!data){
+    try{
+      var raw=localStorage.getItem(CACHE);
+      if(raw){var o=JSON.parse(raw);if(o&&o.data&&o.data.roles){data=o.data;source='cache';cachedAt=o.at||null;}}
+    }catch(e){}
+  }
+  if(!data&&window.__HQ_STATUS_FALLBACK__&&window.__HQ_STATUS_FALLBACK__.roles){
+    data=window.__HQ_STATUS_FALLBACK__;source='embedded';
+  }
+  if(data&&source==='live'){
+    try{localStorage.setItem(CACHE,JSON.stringify({data:data,at:new Date().toISOString()}));}catch(e){}
+  }
+  window.__HQ_STATUS__=data;
+  window.__HQ_STATUS_SOURCE__=source;
+  window.__HQ_STATUS_CACHED_AT__=cachedAt;
+})();
+
+</script>
+<script>
+/* Study X — status view renderer. Reads window.__HQ_STATUS__ (set by status-pre.js). */
+(function(){
+'use strict';
+var SV={};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[m];});}
+function isLive(v){return v==='live';}
+var ARN=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+function arN(n){return String(n).replace(/[0-9]/g,function(d){return ARN[+d];});}
+
+SV.note=function(data,meta){
+  meta=meta||{};
+  var lbl=esc((data&&data.updated_label)||'—');
+  if(meta.source==='live'){
+    return '<div class="sv-note">آخر تحديث للبيانات: <b>'+lbl+'</b> · الصفحة دي بتقرا <b>status.json</b> مباشرة.</div>';
+  }
+  var where=meta.source==='cache'?'آخر نسخة محفوظة على جهازك':'آخر نسخة محفوظة جوه الصفحة';
+  return '<div class="sv-note warn">مش قادرين نجيب أحدث نسخة من السيرفر دلوقتي، فبنعرض <b>'+where+'</b>'+
+         (lbl!=='—'?' — آخر تحديث فيها: <b>'+lbl+'</b>':'')+'.</div>';
+};
+
+SV.roleCard=function(r){
+  var has=r.last&&r.last.title;
+  var col=r.color||'#76c8b9';
+  var h='<article class="sv-card'+(has?'':' idle')+'" style="--sv-c:'+esc(col)+'">';
+  h+='<div class="sv-top"><span class="sv-dot"></span><span class="sv-name">'+esc(r.name)+'</span>'+
+     '<span class="sv-chip'+(has?'':' idle')+'">'+esc(r.state||(has?'نشط':'لم يبدأ'))+'</span></div>';
+  if(r.does) h+='<p class="sv-does">'+esc(r.does)+'</p>';
+  if(has){
+    h+='<div class="sv-last"><div class="lb">آخر مخرج حقيقي</div><div class="tt">'+esc(r.last.title)+'</div>'+
+       '<div class="mt">'+(r.last.at_label?'<span class="at">'+esc(r.last.at_label)+'</span>':'');
+    if(r.last.url) h+='<a class="sv-open" href="'+esc(r.last.url)+'" target="_blank" rel="noopener">افتح</a>';
+    if(!isLive(r.last.verified)) h+='<span class="at">غير مؤكد</span>';
+    h+='</div></div>';
+  }
+  var extra=(r.links||[]).filter(function(l){return l&&l.url&&!(r.last&&l.url===r.last.url);});
+  if(extra.length){
+    h+='<div class="sv-links">';
+    extra.forEach(function(l){
+      h+='<a class="sv-link" href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label||l.url)+
+         (isLive(l.verified)?'':' · غير مؤكد')+'</a>';
+    });
+    h+='</div>';
+  }
+  (r.blocked||[]).forEach(function(b){
+    h+='<div class="sv-flag"><b>متوقف:</b> '+esc(b.what||b)+'</div>';
+  });
+  (r.waiting||[]).forEach(function(w){
+    h+='<div class="sv-flag"><b>مستني:</b> '+esc(w.what||w)+'</div>';
+  });
+  if(!has&&r.note) h+='<p class="sv-empty">'+esc(r.note)+'</p>';
+  else if(r.note) h+='<p class="sv-empty">'+esc(r.note)+'</p>';
+  h+='</article>';
+  return h;
+};
+
+SV.body=function(data,meta){
+  if(!data||!data.roles||!data.roles.length){
+    return '<div class="sv-note warn">مفيش بيانات متاحة دلوقتي. جرّب تحديث الصفحة.</div>';
+  }
+  var roles=data.roles;
+  var active=roles.filter(function(r){return r.last&&r.last.title;}).length;
+  var idle=roles.length-active;
+  var flags=roles.reduce(function(a,r){return a+((r.blocked||[]).length)+((r.waiting||[]).length);},0);
+  var h=SV.note(data,meta);
+  h+='<div class="sv-stats">'+
+     '<div class="sv-stat"><b>'+arN(active)+'</b><span>دور فيه شغل حقيقي</span></div>'+
+     '<div class="sv-stat'+(flags?' warn':'')+'"><b>'+arN(flags)+'</b><span>متوقف / مستني</span></div>'+
+     '<div class="sv-stat"><b>'+arN(idle)+'</b><span>لسه مبدأش</span></div>'+
+     '</div>';
+  h+='<div class="sv-cards">';
+  roles.forEach(function(r){h+=SV.roleCard(r);});
+  h+='</div>';
+  return h;
+};
+
+SV.paint=function(el,data,meta){
+  if(!el) return;
+  el.innerHTML=SV.body(data,meta);
+};
+
+/* full page (static root) */
+SV.mountPage=function(){
+  var root=document.getElementById('svRoot');
+  var data=window.__HQ_STATUS__;
+  SV.paint(root,data,{source:window.__HQ_STATUS_SOURCE__||'embedded'});
+  var btn=document.getElementById('sv3dBtn');
+  if(btn){
+    var ok=false;
+    try{var c=document.createElement('canvas');ok=!!(window.WebGLRenderingContext&&(c.getContext('webgl')||c.getContext('experimental-webgl')));}catch(e){}
+    if(ok){btn.hidden=false;}
+  }
+};
+
+/* overlay inside the 3D page */
+SV.mount3d=function(){
+  if(document.getElementById('svFab')) return;
+  var fab=document.createElement('button');
+  fab.id='svFab'; fab.type='button';
+  fab.innerHTML='<i></i>الشغل الحقيقي';
+  document.body.appendChild(fab);
+  var sheet=document.createElement('div');
+  sheet.id='svSheet';
+  sheet.innerHTML='<div class="sv-close"><button type="button" aria-label="إغلاق">✕</button></div>'+
+    '<div class="sv-root sv-wrap" id="svSheetRoot"></div>';
+  document.body.appendChild(sheet);
+  SV.paint(document.getElementById('svSheetRoot'),window.__HQ_STATUS__,{source:window.__HQ_STATUS_SOURCE__||'embedded'});
+  fab.addEventListener('click',function(){sheet.classList.add('on');});
+  if(location.hash==='#status')sheet.classList.add('on');
+  sheet.querySelector('.sv-close button').addEventListener('click',function(){sheet.classList.remove('on');});
+};
+
+window.StatusView=SV;
+})();
+
+</script>
 <script>
 (function(){
- var KEY='studyx-hq-v1',ST=['جديدة','قيد التنفيذ','بانتظار المراجعة','مكتملة'];
- function glOK(){try{var c=document.createElement('canvas');return !!(window.WebGLRenderingContext&&(c.getContext('webgl')||c.getContext('experimental-webgl')));}catch(e){return false;}}
- var q=location.search;
- if(window.innerWidth>=900 && glOK() && q.indexOf('light')<0){ location.replace('/3d.html'); return; }
- function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[m];});}
- function db(){try{var r=localStorage.getItem(KEY);return r?JSON.parse(r):null;}catch(e){return null;}}
- function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
- function deptName(d,v){if(!v)return '';var x=(d.depts||[]).filter(function(q){return q&&(q.id===v||q.name===v);})[0];if(x)return x.name||'';return typeof v==='string'?v:'';}
- function paint(){
-  var d=db(); if(!d) return;
-  var p=d.people||[],t=d.tasks||[];
-  document.getElementById('s3').textContent=p.length;
-  document.getElementById('s1').textContent=t.filter(function(x){return x.status!=='مكتملة';}).length;
-  document.getElementById('s2').textContent=t.filter(function(x){return x.status==='قيد التنفيذ';}).length;
-  document.getElementById('teamList').innerHTML=p.map(function(x){return '<div class="c"><b>'+esc(x.name)+'</b><small>'+esc(deptName(d,x.dept))+' · '+esc(x.avail||x.type||'')+'</small></div>';}).join('');
-  document.getElementById('taskList').innerHTML=t.map(function(x,i){
-    var o=ST.map(function(s){return '<option'+(s===x.status?' selected':'')+'>'+s+'</option>';}).join('');
-    return '<div class="c"><b>'+esc(x.title)+'</b><small>'+esc(deptName(d,x.dept))+' · '+esc(x.owner||'')+'</small><select data-i="'+i+'">'+o+'</select></div>';
-  }).join('');
-  Array.prototype.forEach.call(document.querySelectorAll('select'),function(s){
-    s.addEventListener('change',function(){var d2=db();if(!d2||!d2.tasks)return;var i=+s.getAttribute('data-i');if(d2.tasks[i]){d2.tasks[i].status=s.value;save(d2);paint();}});
-  });
- }
- paint();
+  var src=window.__HQ_STATUS_SOURCE__;
+  var el=document.getElementById('svLive');
+  el.textContent = src==='live' ? 'مباشر' : 'نسخة محفوظة';
+  if(src!=='live'){el.style.color='#f5ae74';el.style.background='rgba(245,174,116,.14)';el.style.borderColor='rgba(245,174,116,.38)';}
+  StatusView.mountPage();
 })();
 </script>
-</body></html>
+</body>
+</html>
