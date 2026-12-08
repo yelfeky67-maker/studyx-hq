@@ -1857,9 +1857,11 @@ SV.mount3d=function(){
     '<div class="sv-root sv-wrap" id="svSheetRoot"></div>';
   document.body.appendChild(sheet);
   SV.paint(document.getElementById('svSheetRoot'),window.__HQ_STATUS__,{source:window.__HQ_STATUS_SOURCE__||'embedded'});
-  fab.addEventListener('click',function(){sheet.classList.add('on');});
-  if(location.hash==='#status')sheet.classList.add('on');
-  sheet.querySelector('.sv-close button').addEventListener('click',function(){sheet.classList.remove('on');});
+  function open(){sheet.classList.add('on');var f=document.getElementById('fblite');if(f)f.style.display='none';}
+  function close(){sheet.classList.remove('on');var f=document.getElementById('fblite');if(f)f.style.display='';}
+  fab.addEventListener('click',open);
+  if(location.hash==='#status')open();
+  sheet.querySelector('.sv-close button').addEventListener('click',close);
 };
 
 window.StatusView=SV;
