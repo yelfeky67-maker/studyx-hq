@@ -287,6 +287,16 @@ p.psub{font-size:12px;color:rgba(255,253,248,.6);margin:0 4px 14px}
 
 #svSheet.on ~ .fblite,#svSheet.on ~ #svFab{display:none!important}
 
+#svStamp{position:fixed;top:calc(58px + env(safe-area-inset-top));left:50%;right:auto;transform:translateX(-50%);
+  z-index:40;display:flex;align-items:center;gap:6px;background:var(--glass);border:1px solid var(--line);
+  color:#cfe3ee;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:700;font-family:inherit;
+  white-space:nowrap;max-width:calc(100% - 26px);overflow:hidden;cursor:pointer;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 20px rgba(0,0,0,.28)}
+#svStamp i{width:6px;height:6px;border-radius:50%;background:var(--mint);flex:0 0 auto}
+#svStamp span{overflow:hidden;text-overflow:ellipsis}
+#svStamp.warn{border-color:rgba(245,174,116,.42);color:#ffe3c9}
+#svStamp.warn i{background:var(--peach)}
+
 .fbgo{display:inline-block;margin:12px 0 0;text-decoration:none;font-weight:800;font-size:13px;color:#0b1826;background:linear-gradient(135deg,#76c8b9,#a7f0d8);padding:12px 20px;border-radius:14px}
 .fblite{top:auto!important;bottom:calc(86px + env(safe-area-inset-bottom))!important;inset-inline-start:auto!important;inset-inline-end:10px!important}
 </style>
@@ -1168,9 +1178,7 @@ function buildSeed(){
     }
     (r.blocked||[]).forEach(function(b){add('متوقف: '+(b.what||b),d.id,'بانتظار المراجعة','');});
     (r.waiting||[]).forEach(function(w){add('مستني: '+(w.what||w),d.id,'بانتظار المراجعة','');});
-    if(!(r.last&&r.last.title)&&!(r.blocked||[]).length&&!(r.waiting||[]).length){
-      add('لسه مفيش عمل حقيقي اتنفذ من الدور ده',d.id,'جديدة','');
-    }
+    /* دور لسه مفيش له مخرج حقيقي = صفر مهام مفتوحة، مش مهمة وهمية */
   });
   return {v:2,statusUpdated:(st?st.updated:''),settings:{viewAs:'owner'},
     depts:DEPTS.map(function(d){return {id:d.id,name:d.name,role:d.role,color:d.color};}),
@@ -1233,9 +1241,16 @@ function closeSheet(){sheetEl.classList.remove('open');sheetEl.setAttribute('ari
   if(state.tab==='home')homeCard.classList.remove('hide');}
 
 function renderHomeStats(){
+  var st=window.__HQ_STATUS__;
   var open=openTasks(),late=open.filter(isLate),leads=DB.leads.filter(function(l){return l.stage!=='تم البيع';});
-  document.getElementById('s1').textContent=arNum(open.length);
-  document.getElementById('s2').textContent=arNum(late.length);
+  var nOpen=open.length,nLate=late.length;
+  if(st&&st.roles){
+    /* الأرقام من status.json بس: بنود متوقفة + بنود مستنية */
+    nOpen=0;nLate=0;
+    st.roles.forEach(function(r){nOpen+=((r.blocked||[]).length+(r.waiting||[]).length);});
+  }
+  document.getElementById('s1').textContent=arNum(nOpen);
+  document.getElementById('s2').textContent=arNum(nLate);
   document.getElementById('s3').textContent=arNum(leads.length);
 }
 function setTab(t){
@@ -1861,6 +1876,14 @@ SV.mount3d=function(){
   SV.paint(document.getElementById('svSheetRoot'),window.__HQ_STATUS__,{source:window.__HQ_STATUS_SOURCE__||'embedded'});
   function open(){sheet.classList.add('on');var f=document.getElementById('fblite');if(f)f.style.display='none';}
   function close(){sheet.classList.remove('on');var f=document.getElementById('fblite');if(f)f.style.display='';}
+  var st=document.createElement('div');
+  st.id='svStamp';
+  var live=(window.__HQ_STATUS_SOURCE__==='live');
+  var d=window.__HQ_STATUS__||{};
+  st.className='sv-stamp'+(live?'':' warn');
+  st.innerHTML='<i></i><span>آخر تحديث · '+(d.updated_label||'—')+'</span>';
+  document.body.appendChild(st);
+  st.addEventListener('click',open);
   fab.addEventListener('click',open);
   if(location.hash==='#status')open();
   sheet.querySelector('.sv-close button').addEventListener('click',close);
