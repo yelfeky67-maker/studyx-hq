@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-09T01:15:00+02:00",
-  "updated_label": "٩ ديسمبر ٢٠٢٦ · ١:١٥ ص",
+  "updated": "2026-12-09T13:09:52+02:00",
+  "updated_label": "٩ ديسمبر ٢٠٢٦ · ١:٠٩ م",
   "roles": [
     {
       "id": "tiktok",
@@ -12,9 +12,9 @@
       "does": "فيديوهات قصيرة للمنتجات على حساب study.x26",
       "state": "نشط",
       "last": {
-        "title": "٣ فيديوهات نزلت الليلة على الحساب",
+        "title": "٣ فيديوهات نزلت على الحساب",
         "url": "https://www.tiktok.com/@study.x26",
-        "at_label": "٨ ديسمبر ٢٠٢٦ · بالليل",
+        "at_label": "٨ ديسمبر ٢٠٢٦ · ١٠:٢٨ م",
         "verified": "live"
       },
       "links": [
@@ -49,26 +49,21 @@
       "color": "#8fb4ff",
       "does": "بوستات الصفحة والرد على التعليقات والرسائل",
       "state": "نشط",
-      "last": {
-        "title": "الصفحة منشورة باسم Study X",
-        "url": "https://www.facebook.com/people/Study-X/61595095026843/",
-        "at_label": "اتأكدنا منها ٩ ديسمبر ٢٠٢٦",
-        "verified": "live"
-      },
+      "last": null,
       "links": [
         {
           "label": "الصفحة",
           "url": "https://www.facebook.com/people/Study-X/61595095026843/",
-          "verified": "live"
+          "verified": "unconfirmed"
         }
       ],
       "blocked": [],
       "waiting": [
         {
-          "what": "مفيش بوستات مؤكدة على الصفحة — محتاجين تأكيد من يوسف"
+          "what": "بوست مؤكد على الصفحة"
         }
       ],
-      "note": ""
+      "note": "مفيش بوست متأكدين منه على الصفحة."
     },
     {
       "id": "instagram",
@@ -77,9 +72,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "حساب studyx.eg موجود وبيفتح",
+        "title": "٢ بوستات اتنشروا على الحساب",
         "url": "https://www.instagram.com/studyx.eg/",
-        "at_label": "اتأكدنا منه ٩ ديسمبر ٢٠٢٦",
+        "at_label": "٨ ديسمبر ٢٠٢٦ · ٨:٥٥ م",
         "verified": "live"
       },
       "links": [
@@ -87,14 +82,20 @@
           "label": "الحساب",
           "url": "https://www.instagram.com/studyx.eg/",
           "verified": "live"
+        },
+        {
+          "label": "بوست باور بانك Joyroom W020",
+          "url": "https://www.instagram.com/studyx.eg/p/DgssiJYNBCc/",
+          "verified": "live"
+        },
+        {
+          "label": "ريل سماعات Anker Soundcore",
+          "url": "https://www.instagram.com/studyx.eg/reel/DgscATeNacD/",
+          "verified": "live"
         }
       ],
       "blocked": [],
-      "waiting": [
-        {
-          "what": "محتوى البروفايل (بوستات/ريلز) غير مؤكد"
-        }
-      ],
+      "waiting": [],
       "note": ""
     },
     {
@@ -106,7 +107,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "اتأكدنا منه ٩ ديسمبر ٢٠٢٦",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ١:٠٩ م",
         "verified": "live"
       },
       "links": [
@@ -135,7 +136,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش محادثات عملاء متسجلة عندنا، فمفيش مخرج حقيقي أعرضه هنا."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "sales",
@@ -147,7 +148,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش أوردرات أو عملاء متسجلين في النظام."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "logistics",
@@ -159,7 +160,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش شحنات متسجلة، فمفيش حاجة حقيقية أتابعها."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "stock",
@@ -171,7 +172,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش جرد أو كميات متسجلة."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "design",
@@ -183,7 +184,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش تصميمات منشورة باسم الشركة."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "marketing",
@@ -195,7 +196,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش حملة متسجلة بنتايج."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "accounting",
@@ -207,7 +208,7 @@
       "links": [],
       "blocked": [],
       "waiting": [],
-      "note": "لسه مفيش فواتير أو تحصيل متسجل."
+      "note": "مفيش مخرج منشور النهاردة."
     },
     {
       "id": "manager",
