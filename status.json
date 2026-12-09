@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-09T13:09:52+02:00",
-  "updated_label": "٩ ديسمبر ٢٠٢٦ · ١:٠٩ م",
+  "updated": "2026-12-09T23:40:33+02:00",
+  "updated_label": "٩ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -12,9 +12,9 @@
       "does": "فيديوهات قصيرة للمنتجات على حساب study.x26",
       "state": "نشط",
       "last": {
-        "title": "٣ فيديوهات نزلت على الحساب",
-        "url": "https://www.tiktok.com/@study.x26",
-        "at_label": "٨ ديسمبر ٢٠٢٦ · ١٠:٢٨ م",
+        "title": "٢ فيديوهات نزلوا النهاردة",
+        "url": "https://www.tiktok.com/@study.x26/video/7717402338075446548",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ١٠:٢٢ م",
         "verified": "live"
       },
       "links": [
@@ -24,18 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١",
-          "url": "https://www.tiktok.com/@study.x26/video/7717032866172898566",
+          "label": "فيديو ١٠:٢٢ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7717402338075446548",
           "verified": "live"
         },
         {
-          "label": "فيديو ٢",
-          "url": "https://www.tiktok.com/@study.x26/video/7716994462685121813",
-          "verified": "live"
-        },
-        {
-          "label": "فيديو ٣",
-          "url": "https://www.tiktok.com/@study.x26/video/7716920128423726357",
+          "label": "فيديو ٨:٠٤ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7717366669219220757",
           "verified": "live"
         }
       ],
@@ -49,21 +44,27 @@
       "color": "#8fb4ff",
       "does": "بوستات الصفحة والرد على التعليقات والرسائل",
       "state": "نشط",
-      "last": null,
+      "last": {
+        "title": "بوست سماعات X-SCOOT على الصفحة",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TpbhF1mt3RrnWY9rExWrrMHhL9duJSWvCfatydnFPfewrWMZxq1wfhnPWexVA6L3l&id=61595095026843",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ٩:٣٢ ص",
+        "verified": "live"
+      },
       "links": [
         {
           "label": "الصفحة",
           "url": "https://www.facebook.com/people/Study-X/61595095026843/",
-          "verified": "unconfirmed"
+          "verified": "live"
+        },
+        {
+          "label": "البوست",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TpbhF1mt3RrnWY9rExWrrMHhL9duJSWvCfatydnFPfewrWMZxq1wfhnPWexVA6L3l&id=61595095026843",
+          "verified": "live"
         }
       ],
       "blocked": [],
-      "waiting": [
-        {
-          "what": "بوست مؤكد على الصفحة"
-        }
-      ],
-      "note": "مفيش بوست متأكدين منه على الصفحة."
+      "waiting": [],
+      "note": ""
     },
     {
       "id": "instagram",
@@ -72,9 +73,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "٢ بوستات اتنشروا على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/",
-        "at_label": "٨ ديسمبر ٢٠٢٦ · ٨:٥٥ م",
+        "title": "ريل باور بانك لاسلكي + بوست ساعة Samsung",
+        "url": "https://www.instagram.com/studyx.eg/reel/DgvOPPKNeHI/",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ٨:٢٨ م",
         "verified": "live"
       },
       "links": [
@@ -84,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "بوست باور بانك Joyroom W020",
-          "url": "https://www.instagram.com/studyx.eg/p/DgssiJYNBCc/",
+          "label": "ريل باور بانك لاسلكي 10000mAh",
+          "url": "https://www.instagram.com/studyx.eg/reel/DgvOPPKNeHI/",
           "verified": "live"
         },
         {
-          "label": "ريل سماعات Anker Soundcore",
-          "url": "https://www.instagram.com/studyx.eg/reel/DgscATeNacD/",
+          "label": "بوست ساعة Samsung Galaxy Watch8",
+          "url": "https://www.instagram.com/studyx.eg/p/Dguju3JNgW0/",
           "verified": "live"
         }
       ],
@@ -107,7 +108,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "٩ ديسمبر ٢٠٢٦ · ١:٠٩ م",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
@@ -217,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي (نسخة الشغل الحقيقي) اتنشر على GitHub Pages",
+        "title": "المقر الافتراضي اتحدّث بشغل ٩ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٩ ديسمبر ٢٠٢٦ · ١٢:٤٠ ص",
+        "at_label": "٩ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
