@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-11T23:42:29+02:00",
-  "updated_label": "١١ ديسمبر ٢٠٢٦ · ١١:٤٢ م",
+  "updated": "2026-12-12T23:40:46+02:00",
+  "updated_label": "١٢ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7718147749723655444",
-        "at_label": "١١ ديسمبر ٢٠٢٦ · ١٠:٣٥ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7718514712446520628",
+        "at_label": "١٢ ديسمبر ٢٠٢٦ · ١٠:١٩ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٣٥ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7718147749723655444",
+          "label": "فيديو ١٠:١٩ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7718514712446520628",
           "verified": "live"
         },
         {
-          "label": "فيديو ٧:٥١ م · Soundcore R60i",
-          "url": "https://www.tiktok.com/@study.x26/video/7718105688647519489",
+          "label": "فيديو ٧:٤٢ م · هيدفون A17 Pro",
+          "url": "https://www.tiktok.com/@study.x26/video/7718474311270550785",
           "verified": "live"
         }
       ],
@@ -57,14 +57,14 @@
           "verified": "live"
         },
         {
-          "label": "الريل",
+          "label": "آخر ريل",
           "url": "https://www.facebook.com/reel/1518260163495257/",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": ""
+      "note": "مفيش بوست نزل على الصفحة النهاردة."
     },
     {
       "id": "instagram",
@@ -73,9 +73,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "ريل Buds3 Pro + بوست هيدفون X-SCOOT",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dg0YkdVtFqh/",
-        "at_label": "١١ ديسمبر ٢٠٢٦ · ٨:٣٤ م",
+        "title": "ريل + بوست على الحساب",
+        "url": "https://www.instagram.com/studyx.eg/reel/Dg282h7NwaQ/",
+        "at_label": "١٢ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -85,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل سماعة Buds3 Pro",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dg0YkdVtFqh/",
+          "label": "ريل ٨:٣٠ م",
+          "url": "https://www.instagram.com/studyx.eg/reel/Dg282h7NwaQ/",
           "verified": "live"
         },
         {
-          "label": "بوست هيدفون X-SCOOT XS-652",
-          "url": "https://www.instagram.com/studyx.eg/p/DgztYbaNNNl/",
+          "label": "بوست ٢:١٦ م",
+          "url": "https://www.instagram.com/studyx.eg/p/Dg2SHv3tqPL/",
           "verified": "live"
         }
       ],
@@ -108,7 +108,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١١ ديسمبر ٢٠٢٦ · ١١:٤٢ م",
+        "at_label": "١٢ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
@@ -218,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١١ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١٢ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١١ ديسمبر ٢٠٢٦ · ١١:٤٢ م",
+        "at_label": "١٢ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
