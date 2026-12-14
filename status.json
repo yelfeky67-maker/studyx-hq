@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-13T23:40:45+02:00",
-  "updated_label": "١٣ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+  "updated": "2026-12-14T23:40:20+02:00",
+  "updated_label": "١٤ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -12,9 +12,9 @@
       "does": "فيديوهات قصيرة للمنتجات على حساب study.x26",
       "state": "نشط",
       "last": {
-        "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7718885934997015829",
-        "at_label": "١٣ ديسمبر ٢٠٢٦ · ١٠:١٩ م",
+        "title": "٣ فيديوهات نزلوا النهاردة",
+        "url": "https://www.tiktok.com/@study.x26/video/7719260701096807700",
+        "at_label": "١٤ ديسمبر ٢٠٢٦ · ١٠:٣٣ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,18 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:١٩ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7718885934997015829",
+          "label": "فيديو ١٠:٣٣ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7719260701096807700",
           "verified": "live"
         },
         {
-          "label": "فيديو ٧:٤٢ م · Celebrat ST-A51",
-          "url": "https://www.tiktok.com/@study.x26/video/7718845516829723924",
+          "label": "فيديو ١٠:٢٥ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7719258613981744404",
+          "verified": "live"
+        },
+        {
+          "label": "فيديو ٧:٤٩ م · X-SCOOT XS-650",
+          "url": "https://www.tiktok.com/@study.x26/video/7719218264114547974",
           "verified": "live"
         }
       ],
@@ -74,8 +79,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل + بوست على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dg5hpXeN8T4/",
-        "at_label": "١٣ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
+        "url": "https://www.instagram.com/studyx.eg/reel/Dg8GUAstt6B/",
+        "at_label": "١٤ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -86,12 +91,12 @@
         },
         {
           "label": "ريل ٨:٣٠ م",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dg5hpXeN8T4/",
+          "url": "https://www.instagram.com/studyx.eg/reel/Dg8GUAstt6B/",
           "verified": "live"
         },
         {
-          "label": "بوست ٧:٠٨ م",
-          "url": "https://www.instagram.com/studyx.eg/p/Dg5YRnqtDMV/",
+          "label": "بوست ٢:١٥ م",
+          "url": "https://www.instagram.com/studyx.eg/p/Dg7bmrXtOob/",
           "verified": "live"
         }
       ],
@@ -108,7 +113,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٣ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "١٤ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
@@ -218,9 +223,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١٣ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١٤ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١٣ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "١٤ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
