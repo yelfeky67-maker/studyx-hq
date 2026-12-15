@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-14T23:40:20+02:00",
-  "updated_label": "١٤ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+  "updated": "2026-12-15T23:39:53+02:00",
+  "updated_label": "١٥ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
   "roles": [
     {
       "id": "tiktok",
@@ -12,9 +12,9 @@
       "does": "فيديوهات قصيرة للمنتجات على حساب study.x26",
       "state": "نشط",
       "last": {
-        "title": "٣ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7719260701096807700",
-        "at_label": "١٤ ديسمبر ٢٠٢٦ · ١٠:٣٣ م",
+        "title": "٤ فيديوهات نزلوا النهاردة",
+        "url": "https://www.tiktok.com/@study.x26/video/7719629113211866388",
+        "at_label": "١٥ ديسمبر ٢٠٢٦ · ١٠:٢٣ م",
         "verified": "live"
       },
       "links": [
@@ -24,18 +24,23 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٣٣ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7719260701096807700",
+          "label": "فيديو ١٠:٢٣ م · Cat Ear P47M",
+          "url": "https://www.tiktok.com/@study.x26/video/7719629113211866388",
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٢٥ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7719258613981744404",
+          "label": "فيديو ٨:٠٢ م · Soundcore R50i",
+          "url": "https://www.tiktok.com/@study.x26/video/7719592756183698709",
           "verified": "live"
         },
         {
-          "label": "فيديو ٧:٤٩ م · X-SCOOT XS-650",
-          "url": "https://www.tiktok.com/@study.x26/video/7719218264114547974",
+          "label": "فيديو ٤:٢٩ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7719537863418744070",
+          "verified": "live"
+        },
+        {
+          "label": "فيديو ٤:١٩ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7719535297821789441",
           "verified": "live"
         }
       ],
@@ -78,9 +83,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "ريل + بوست على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dg8GUAstt6B/",
-        "at_label": "١٤ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
+        "title": "ريل ساعة Samsung Galaxy Watch 8",
+        "url": "https://www.instagram.com/studyx.eg/reel/Dg-reFqN7d6/",
+        "at_label": "١٥ ديسمبر ٢٠٢٦ · ٨:٣١ م",
         "verified": "live"
       },
       "links": [
@@ -90,13 +95,8 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٣٠ م",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dg8GUAstt6B/",
-          "verified": "live"
-        },
-        {
-          "label": "بوست ٢:١٥ م",
-          "url": "https://www.instagram.com/studyx.eg/p/Dg7bmrXtOob/",
+          "label": "ريل ٨:٣١ م",
+          "url": "https://www.instagram.com/studyx.eg/reel/Dg-reFqN7d6/",
           "verified": "live"
         }
       ],
@@ -113,7 +113,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٤ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "١٥ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
         "verified": "live"
       },
       "links": [
@@ -223,9 +223,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١٤ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١٥ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١٤ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "١٥ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
         "verified": "live"
       },
       "links": [
