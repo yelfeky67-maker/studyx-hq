@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-15T23:39:53+02:00",
-  "updated_label": "١٥ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
+  "updated": "2026-12-16T23:40:09+02:00",
+  "updated_label": "١٦ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٤ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7719629113211866388",
-        "at_label": "١٥ ديسمبر ٢٠٢٦ · ١٠:٢٣ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7720001416152108309",
+        "at_label": "١٦ ديسمبر ٢٠٢٦ · ١٠:٢٨ م",
         "verified": "live"
       },
       "links": [
@@ -24,23 +24,23 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٢٣ م · Cat Ear P47M",
-          "url": "https://www.tiktok.com/@study.x26/video/7719629113211866388",
+          "label": "فيديو ١٠:٢٨ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7720001416152108309",
           "verified": "live"
         },
         {
-          "label": "فيديو ٨:٠٢ م · Soundcore R50i",
-          "url": "https://www.tiktok.com/@study.x26/video/7719592756183698709",
+          "label": "فيديو ٨:٠٣ م · SABRI PRO",
+          "url": "https://www.tiktok.com/@study.x26/video/7719964006764580116",
           "verified": "live"
         },
         {
-          "label": "فيديو ٤:٢٩ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7719537863418744070",
+          "label": "فيديو ٢:١٤ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7719874239989304597",
           "verified": "live"
         },
         {
-          "label": "فيديو ٤:١٩ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7719535297821789441",
+          "label": "فيديو ٢:٠٢ م · نسخة R60i الجديدة",
+          "url": "https://www.tiktok.com/@study.x26/video/7719871165744942357",
           "verified": "live"
         }
       ],
@@ -56,8 +56,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل على الصفحة",
-        "url": "https://www.facebook.com/reel/1518260163495257/",
-        "at_label": "١١ ديسمبر ٢٠٢٦ · ٨:٤١ م",
+        "url": "https://www.facebook.com/reel/1162586813143002",
+        "at_label": "١٦ ديسمبر ٢٠٢٦ · ٨:٤٥ م",
         "verified": "live"
       },
       "links": [
@@ -67,14 +67,14 @@
           "verified": "live"
         },
         {
-          "label": "آخر ريل",
-          "url": "https://www.facebook.com/reel/1518260163495257/",
+          "label": "الريل",
+          "url": "https://www.facebook.com/reel/1162586813143002",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": "مفيش بوست نزل على الصفحة النهاردة."
+      "note": ""
     },
     {
       "id": "instagram",
@@ -83,9 +83,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "ريل ساعة Samsung Galaxy Watch 8",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dg-reFqN7d6/",
-        "at_label": "١٥ ديسمبر ٢٠٢٦ · ٨:٣١ م",
+        "title": "ريل هيدفون Cat Ear P47M",
+        "url": "https://www.instagram.com/studyx.eg/reel/DhBP-9NtlG9/",
+        "at_label": "١٦ ديسمبر ٢٠٢٦ · ٨:٣٢ م",
         "verified": "live"
       },
       "links": [
@@ -95,8 +95,8 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٣١ م",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dg-reFqN7d6/",
+          "label": "ريل ٨:٣٢ م",
+          "url": "https://www.instagram.com/studyx.eg/reel/DhBP-9NtlG9/",
           "verified": "live"
         }
       ],
@@ -113,7 +113,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٥ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
+        "at_label": "١٦ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
@@ -223,9 +223,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١٥ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١٦ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١٥ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
+        "at_label": "١٦ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
