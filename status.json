@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-16T23:40:09+02:00",
-  "updated_label": "١٦ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+  "updated": "2026-12-17T23:40:40+02:00",
+  "updated_label": "١٧ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٤ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7720001416152108309",
-        "at_label": "١٦ ديسمبر ٢٠٢٦ · ١٠:٢٨ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7720372967850511637",
+        "at_label": "١٧ ديسمبر ٢٠٢٦ · ١٠:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -24,23 +24,23 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٢٨ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7720001416152108309",
+          "label": "فيديو ١٠:٣٠ م · Oraimo Watch 6N",
+          "url": "https://www.tiktok.com/@study.x26/video/7720372967850511637",
           "verified": "live"
         },
         {
-          "label": "فيديو ٨:٠٣ م · SABRI PRO",
-          "url": "https://www.tiktok.com/@study.x26/video/7719964006764580116",
+          "label": "فيديو ٧:٥٣ م",
+          "url": "https://www.tiktok.com/@study.x26/video/7720332656688352518",
           "verified": "live"
         },
         {
-          "label": "فيديو ٢:١٤ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7719874239989304597",
+          "label": "فيديو ٧:٤٣ م · SODA STS240",
+          "url": "https://www.tiktok.com/@study.x26/video/7720330061659852053",
           "verified": "live"
         },
         {
-          "label": "فيديو ٢:٠٢ م · نسخة R60i الجديدة",
-          "url": "https://www.tiktok.com/@study.x26/video/7719871165744942357",
+          "label": "فيديو ٣:١٧ م · نسخة ce51 الجديدة",
+          "url": "https://www.tiktok.com/@study.x26/video/7720261475826175253",
           "verified": "live"
         }
       ],
@@ -56,8 +56,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل على الصفحة",
-        "url": "https://www.facebook.com/reel/1162586813143002",
-        "at_label": "١٦ ديسمبر ٢٠٢٦ · ٨:٤٥ م",
+        "url": "https://www.facebook.com/reel/1721452412715417",
+        "at_label": "١٧ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -68,7 +68,7 @@
         },
         {
           "label": "الريل",
-          "url": "https://www.facebook.com/reel/1162586813143002",
+          "url": "https://www.facebook.com/reel/1721452412715417",
           "verified": "live"
         }
       ],
@@ -83,9 +83,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "ريل هيدفون Cat Ear P47M",
-        "url": "https://www.instagram.com/studyx.eg/reel/DhBP-9NtlG9/",
-        "at_label": "١٦ ديسمبر ٢٠٢٦ · ٨:٣٢ م",
+        "title": "ريل + بوست على الحساب",
+        "url": "https://www.instagram.com/reel/DhD04OMNb5E/",
+        "at_label": "١٧ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -95,8 +95,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٣٢ م",
-          "url": "https://www.instagram.com/studyx.eg/reel/DhBP-9NtlG9/",
+          "label": "ريل ٨:٣٠ م",
+          "url": "https://www.instagram.com/reel/DhD04OMNb5E/",
+          "verified": "live"
+        },
+        {
+          "label": "بوست ٢:١٤ م · Oraimo Watch 6N",
+          "url": "https://www.instagram.com/p/DhDJ2ovNEHq/",
           "verified": "live"
         }
       ],
@@ -111,15 +116,15 @@
       "does": "المتجر على Manus وصفحات المنتجات والعروض",
       "state": "نشط",
       "last": {
-        "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
-        "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٦ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "title": "المتجر على اللينك الجديد: Study X | إكسسوارات تقنية",
+        "url": "https://studyx-eg.manus.space",
+        "at_label": "١٧ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
         {
-          "label": "المتجر (Manus)",
-          "url": "https://studyx-mprdkqu6.manus.space",
+          "label": "المتجر",
+          "url": "https://studyx-eg.manus.space",
           "verified": "live"
         },
         {
@@ -223,9 +228,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١٦ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١٧ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١٦ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "١٧ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
         "verified": "live"
       },
       "links": [
