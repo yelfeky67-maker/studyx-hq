@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-18T23:41:56+02:00",
-  "updated_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤١ م",
+  "updated": "2026-12-18T23:43:41+02:00",
+  "updated_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤٣ م",
   "roles": [
     {
       "id": "tiktok",
@@ -111,9 +111,9 @@
       "does": "المتجر على Manus وصفحات المنتجات والعروض",
       "state": "نشط",
       "last": {
-        "title": "المتجر شغال على اللينك القديم: Study X",
+        "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤١ م",
+        "at_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤٣ م",
         "verified": "live"
       },
       "links": [
@@ -130,7 +130,7 @@
       ],
       "blocked": [],
       "waiting": [],
-      "note": "لينك المتجر الجديد (studyx-eg.manus.space) مش بيفتح دلوقتي، فاللينك القديم هو اللي شغال."
+      "note": ""
     },
     {
       "id": "support",
