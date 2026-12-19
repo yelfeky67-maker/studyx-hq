@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-18T23:43:41+02:00",
-  "updated_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤٣ م",
+  "updated": "2026-12-19T23:39:33+02:00",
+  "updated_label": "١٩ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
   "roles": [
     {
       "id": "tiktok",
@@ -12,9 +12,9 @@
       "does": "فيديوهات قصيرة للمنتجات على حساب study.x26",
       "state": "نشط",
       "last": {
-        "title": "٤ فيديوهات نزلوا ١٧ ديسمبر",
-        "url": "https://www.tiktok.com/@study.x26/video/7720372967850511637",
-        "at_label": "١٧ ديسمبر ٢٠٢٦ · ١٠:٣٠ م",
+        "title": "٢ فيديوهات نزلوا النهاردة",
+        "url": "https://www.tiktok.com/@study.x26/video/7721106537292254485",
+        "at_label": "١٩ ديسمبر ٢٠٢٦ · ٩:٥٦ م",
         "verified": "live"
       },
       "links": [
@@ -24,29 +24,19 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٣٠ م · Oraimo Watch 6N",
-          "url": "https://www.tiktok.com/@study.x26/video/7720372967850511637",
+          "label": "فيديو ٩:٥٦ م · باور بانك Joyroom",
+          "url": "https://www.tiktok.com/@study.x26/video/7721106537292254485",
           "verified": "live"
         },
         {
-          "label": "فيديو ٧:٥٣ م",
-          "url": "https://www.tiktok.com/@study.x26/video/7720332656688352518",
-          "verified": "live"
-        },
-        {
-          "label": "فيديو ٧:٤٣ م · SODA STS240",
-          "url": "https://www.tiktok.com/@study.x26/video/7720330061659852053",
-          "verified": "live"
-        },
-        {
-          "label": "فيديو ٣:١٧ م · نسخة ce51 الجديدة",
-          "url": "https://www.tiktok.com/@study.x26/video/7720261475826175253",
+          "label": "فيديو ٦:٠٢ م · Oraimo Watch 6 Lite",
+          "url": "https://www.tiktok.com/@study.x26/video/7721046119001738548",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": "مفيش فيديو نزل النهاردة."
+      "note": ""
     },
     {
       "id": "facebook",
@@ -83,9 +73,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "بوست إيربودز Soundcore K20i",
-        "url": "https://www.instagram.com/studyx.eg/p/DhFuf2lNp7w/",
-        "at_label": "١٨ ديسمبر ٢٠٢٦ · ٢:١٤ م",
+        "title": "ريل ساعة Oraimo Watch 6N",
+        "url": "https://www.instagram.com/studyx.eg/reel/DhI913IN9v6/",
+        "at_label": "١٩ ديسمبر ٢٠٢٦ · ٨:٢٦ م",
         "verified": "live"
       },
       "links": [
@@ -95,14 +85,19 @@
           "verified": "live"
         },
         {
-          "label": "بوست ٢:١٤ م",
-          "url": "https://www.instagram.com/studyx.eg/p/DhFuf2lNp7w/",
+          "label": "ريل ٨:٢٦ م",
+          "url": "https://www.instagram.com/studyx.eg/reel/DhI913IN9v6/",
+          "verified": "live"
+        },
+        {
+          "label": "بوست ٢:٥٨ م",
+          "url": "https://www.instagram.com/studyx.eg/p/DhIYfXitk5k/",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": "مفيش ريل نزل النهاردة."
+      "note": ""
     },
     {
       "id": "site",
@@ -113,7 +108,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤٣ م",
+        "at_label": "١٩ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
         "verified": "live"
       },
       "links": [
@@ -223,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١٨ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١٩ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١٨ ديسمبر ٢٠٢٦ · ١١:٤١ م",
+        "at_label": "١٩ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
         "verified": "live"
       },
       "links": [
