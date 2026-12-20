@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-19T23:39:33+02:00",
-  "updated_label": "١٩ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
+  "updated": "2026-12-21T00:31:25+02:00",
+  "updated_label": "٢١ ديسمبر ٢٠٢٦ · ١٢:٣١ ص",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7721106537292254485",
-        "at_label": "١٩ ديسمبر ٢٠٢٦ · ٩:٥٦ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7721388573391490325",
+        "at_label": "٢٠ ديسمبر ٢٠٢٦ · ٤:١١ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ٩:٥٦ م · باور بانك Joyroom",
-          "url": "https://www.tiktok.com/@study.x26/video/7721106537292254485",
+          "label": "فيديو ٤:١١ م · X-SCOOT XS-655",
+          "url": "https://www.tiktok.com/@study.x26/video/7721388573391490325",
           "verified": "live"
         },
         {
-          "label": "فيديو ٦:٠٢ م · Oraimo Watch 6 Lite",
-          "url": "https://www.tiktok.com/@study.x26/video/7721046119001738548",
+          "label": "فيديو ١٠:٤١ ص",
+          "url": "https://www.tiktok.com/@study.x26/video/7721303689394277653",
           "verified": "live"
         }
       ],
@@ -73,9 +73,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "ريل ساعة Oraimo Watch 6N",
-        "url": "https://www.instagram.com/studyx.eg/reel/DhI913IN9v6/",
-        "at_label": "١٩ ديسمبر ٢٠٢٦ · ٨:٢٦ م",
+        "title": "بوست ساعة Oraimo Watch 6 Lite",
+        "url": "https://www.instagram.com/studyx.eg/p/DhK4vb7NR3H/",
+        "at_label": "٢٠ ديسمبر ٢٠٢٦ · ٢:١٨ م",
         "verified": "live"
       },
       "links": [
@@ -85,19 +85,14 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٢٦ م",
-          "url": "https://www.instagram.com/studyx.eg/reel/DhI913IN9v6/",
-          "verified": "live"
-        },
-        {
-          "label": "بوست ٢:٥٨ م",
-          "url": "https://www.instagram.com/studyx.eg/p/DhIYfXitk5k/",
+          "label": "بوست ٢:١٨ م",
+          "url": "https://www.instagram.com/studyx.eg/p/DhK4vb7NR3H/",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": ""
+      "note": "مفيش ريل نزل النهاردة."
     },
     {
       "id": "site",
@@ -108,7 +103,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "١٩ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
+        "at_label": "٢١ ديسمبر ٢٠٢٦ · ١٢:٣١ ص",
         "verified": "live"
       },
       "links": [
@@ -218,9 +213,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ١٩ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ٢٠ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "١٩ ديسمبر ٢٠٢٦ · ١١:٣٩ م",
+        "at_label": "٢١ ديسمبر ٢٠٢٦ · ١٢:٣١ ص",
         "verified": "live"
       },
       "links": [
