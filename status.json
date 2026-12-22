@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-21T23:40:12+02:00",
-  "updated_label": "٢١ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+  "updated": "2026-12-22T23:30:00+02:00",
+  "updated_label": "٢٢ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7721784772611411201",
-        "at_label": "٢١ ديسمبر ٢٠٢٦ · ٥:٤٨ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7722151060407586068",
+        "at_label": "٢٢ ديسمبر ٢٠٢٦ · ٥:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ٥:٤٨ م · عرض X10 Ultra 3",
-          "url": "https://www.tiktok.com/@study.x26/video/7721784772611411201",
+          "label": "فيديو ٥:٣٠ م · عرض Cat Ear P47M",
+          "url": "https://www.tiktok.com/@study.x26/video/7722151060407586068",
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٥١ ص",
-          "url": "https://www.tiktok.com/@study.x26/video/7721677311958961429",
+          "label": "فيديو ١١:٤٢ ص",
+          "url": "https://www.tiktok.com/@study.x26/video/7722061477359684884",
           "verified": "live"
         }
       ],
@@ -73,9 +73,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "بوست سماعات SODA STS240",
-        "url": "https://www.instagram.com/studyx.eg/p/DhNit4jN2YY/",
-        "at_label": "٢١ ديسمبر ٢٠٢٦ · ٣:٠٤ م",
+        "title": "ريل عرض Cat Ear + بوست باور بانك Earldom",
+        "url": "https://www.instagram.com/studyx.eg/reel/DhQY10qNntD/",
+        "at_label": "٢٢ ديسمبر ٢٠٢٦ · ٥:٣٥ م",
         "verified": "live"
       },
       "links": [
@@ -85,14 +85,19 @@
           "verified": "live"
         },
         {
-          "label": "بوست ٣:٠٤ م",
-          "url": "https://www.instagram.com/studyx.eg/p/DhNit4jN2YY/",
+          "label": "ريل ٥:٣٥ م",
+          "url": "https://www.instagram.com/studyx.eg/reel/DhQY10qNntD/",
+          "verified": "live"
+        },
+        {
+          "label": "بوست ٢:٢١ م",
+          "url": "https://www.instagram.com/studyx.eg/p/DhQCpijNRz8/",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": "مفيش ريل نزل النهاردة."
+      "note": ""
     },
     {
       "id": "site",
@@ -103,7 +108,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "٢١ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "٢٢ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -213,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ٢١ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ٢٢ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٢١ ديسمبر ٢٠٢٦ · ١١:٤٠ م",
+        "at_label": "٢٢ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
