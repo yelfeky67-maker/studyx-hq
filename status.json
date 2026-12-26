@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-25T23:36:07+02:00",
-  "updated_label": "٢٥ ديسمبر ٢٠٢٦ · ١١:٣٦ م",
+  "updated": "2026-12-26T23:37:34+02:00",
+  "updated_label": "٢٦ ديسمبر ٢٠٢٦ · ١١:٣٧ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7723342988188994836",
-        "at_label": "٢٥ ديسمبر ٢٠٢٦ · ١٠:٣٥ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7723723333761551637",
+        "at_label": "٢٦ ديسمبر ٢٠٢٦ · ١١:١١ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٣٥ م · سماعات SODA STS240",
-          "url": "https://www.tiktok.com/@study.x26/video/7723342988188994836",
+          "label": "فيديو ١١:١١ م · Oraimo Watch 6N",
+          "url": "https://www.tiktok.com/@study.x26/video/7723723333761551637",
           "verified": "live"
         },
         {
-          "label": "فيديو ٧:١٩ م · باور بانك Joyroom",
-          "url": "https://www.tiktok.com/@study.x26/video/7723292436449004821",
+          "label": "فيديو ٨:٢٠ م · Soundcore K20i",
+          "url": "https://www.tiktok.com/@study.x26/video/7723679457604570388",
           "verified": "live"
         }
       ],
@@ -46,8 +46,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل على الصفحة",
-        "url": "https://www.facebook.com/reel/1721452412715417",
-        "at_label": "١٧ ديسمبر ٢٠٢٦ · ٨:٣٠ م",
+        "url": "https://www.facebook.com/reel/1701532404795700",
+        "at_label": "٢٦ ديسمبر ٢٠٢٦ · ٨:٢٧ م",
         "verified": "live"
       },
       "links": [
@@ -58,13 +58,13 @@
         },
         {
           "label": "الريل",
-          "url": "https://www.facebook.com/reel/1721452412715417",
+          "url": "https://www.facebook.com/reel/1701532404795700",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": "مفيش بوست نزل على الصفحة النهاردة."
+      "note": ""
     },
     {
       "id": "instagram",
@@ -73,9 +73,9 @@
       "does": "ريلز وستوريز وهايلايت المنتجات",
       "state": "نشط",
       "last": {
-        "title": "ريل إيربودز Soundcore R50i",
-        "url": "https://www.instagram.com/studyx.eg/reel/DhYaxaxtrw2/",
-        "at_label": "٢٥ ديسمبر ٢٠٢٦ · ٨:٢٦ م",
+        "title": "ريل + بوست على الحساب",
+        "url": "https://www.instagram.com/studyx.eg/reel/DhbAq3GNXdM/",
+        "at_label": "٢٦ ديسمبر ٢٠٢٦ · ٨:٣٥ م",
         "verified": "live"
       },
       "links": [
@@ -85,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٢٦ م",
-          "url": "https://www.instagram.com/studyx.eg/reel/DhYaxaxtrw2/",
+          "label": "ريل ٨:٣٥ م",
+          "url": "https://www.instagram.com/studyx.eg/reel/DhbAq3GNXdM/",
           "verified": "live"
         },
         {
-          "label": "بوست ٢:١٥ م · باور بانك START ES07",
-          "url": "https://www.instagram.com/studyx.eg/p/DhXwToFN_D5/",
+          "label": "بوست ٢:٣٦ م · إيربودز VANCL Pro",
+          "url": "https://www.instagram.com/studyx.eg/p/DhaXiJltJA8/",
           "verified": "live"
         }
       ],
@@ -108,7 +108,7 @@
       "last": {
         "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
         "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "٢٥ ديسمبر ٢٠٢٦ · ١١:٣٦ م",
+        "at_label": "٢٦ ديسمبر ٢٠٢٦ · ١١:٣٧ م",
         "verified": "live"
       },
       "links": [
@@ -218,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ٢٥ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ٢٦ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٢٥ ديسمبر ٢٠٢٦ · ١١:٣٦ م",
+        "at_label": "٢٦ ديسمبر ٢٠٢٦ · ١١:٣٧ م",
         "verified": "live"
       },
       "links": [
