@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-27T23:38:00+02:00",
-  "updated_label": "٢٧ ديسمبر ٢٠٢٦ · ١١:٣٨ م",
+  "updated": "2026-12-28T23:30:00+02:00",
+  "updated_label": "٢٨ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7724093946820840705",
-        "at_label": "٢٧ ديسمبر ٢٠٢٦ · ١١:٠٩ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7724458711909027092",
+        "at_label": "٢٨ ديسمبر ٢٠٢٦ · ١٠:٤٤ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١١:٠٩ م · START ES07 باور بانك",
-          "url": "https://www.tiktok.com/@study.x26/video/7724093946820840705",
+          "label": "فيديو ١٠:٤٤ م · X-SCOOT XS-652",
+          "url": "https://www.tiktok.com/@study.x26/video/7724458711909027092",
           "verified": "live"
         },
         {
-          "label": "فيديو ٨:١٩ م · Galaxy Watch8",
-          "url": "https://www.tiktok.com/@study.x26/video/7724050045208759604",
+          "label": "فيديو ٨:٣٣ م · Soundcore R60i NC",
+          "url": "https://www.tiktok.com/@study.x26/video/7724424898164100373",
           "verified": "live"
         }
       ],
@@ -64,7 +64,7 @@
       ],
       "blocked": [],
       "waiting": [],
-      "note": ""
+      "note": "مفيش بوست نزل على الصفحة النهاردة."
     },
     {
       "id": "instagram",
@@ -74,8 +74,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل + بوست على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dhdj1MitfOT/",
-        "at_label": "٢٧ ديسمبر ٢٠٢٦ · ٨:٢٢ م",
+        "url": "https://www.instagram.com/studyx.eg/reel/DhgKFkatsQT/",
+        "at_label": "٢٨ ديسمبر ٢٠٢٦ · ٨:٣٤ م",
         "verified": "live"
       },
       "links": [
@@ -85,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٢٢ م · Oraimo Watch 6N",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dhdj1MitfOT/",
+          "label": "ريل ٨:٣٤ م · START ES07 باور بانك",
+          "url": "https://www.instagram.com/studyx.eg/reel/DhgKFkatsQT/",
           "verified": "live"
         },
         {
-          "label": "بوست ٢:١٥ م · Joyroom JR-W020 باور بانك",
-          "url": "https://www.instagram.com/studyx.eg/p/Dhc53bVNs3k/",
+          "label": "بوست ٣:٠٠ م · هيدفون X-SCOOT XS-652",
+          "url": "https://www.instagram.com/studyx.eg/p/Dhfj5UeN7B3/",
           "verified": "live"
         }
       ],
@@ -106,15 +106,15 @@
       "does": "المتجر على Manus وصفحات المنتجات والعروض",
       "state": "نشط",
       "last": {
-        "title": "المتجر شغال: Study X | متجر إكسسوارات الموبايل والتقنية",
-        "url": "https://studyx-mprdkqu6.manus.space",
-        "at_label": "٢٧ ديسمبر ٢٠٢٦ · ١١:٣٨ م",
+        "title": "المتجر شغال: Study X — عدّة الجامعة من مكان واحد",
+        "url": "https://studyx.studyx-eg.workers.dev",
+        "at_label": "٢٨ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
         {
           "label": "المتجر",
-          "url": "https://studyx-mprdkqu6.manus.space",
+          "url": "https://studyx.studyx-eg.workers.dev",
           "verified": "live"
         },
         {
@@ -218,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ٢٧ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ٢٨ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٢٧ ديسمبر ٢٠٢٦ · ١١:٣٨ م",
+        "at_label": "٢٨ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
