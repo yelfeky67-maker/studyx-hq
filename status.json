@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-29T23:30:00+02:00",
-  "updated_label": "٢٩ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+  "updated": "2026-12-30T23:30:00+02:00",
+  "updated_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7724830522509135124",
-        "at_label": "٢٩ ديسمبر ٢٠٢٦ · ١٠:٤٧ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7725200466929356053",
+        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١٠:٤٣ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٤٧ م · ساعة JOYROOM ft1",
-          "url": "https://www.tiktok.com/@study.x26/video/7724830522509135124",
+          "label": "فيديو ١٠:٤٣ م · هيدفون X-SCOOT XS-655",
+          "url": "https://www.tiktok.com/@study.x26/video/7725200466929356053",
           "verified": "live"
         },
         {
-          "label": "فيديو ٨:٢٤ م · إيربودز VANCL Pro 2 ANC",
-          "url": "https://www.tiktok.com/@study.x26/video/7724793567448780053",
+          "label": "فيديو ٨:١٧ م · إيربودز Galaxy Buds3 Pro",
+          "url": "https://www.tiktok.com/@study.x26/video/7725162942655728916",
           "verified": "live"
         }
       ],
@@ -46,8 +46,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل على الصفحة",
-        "url": "https://www.facebook.com/reel/1478544103904097",
-        "at_label": "٢٧ ديسمبر ٢٠٢٦ · ٤:٤٤ م",
+        "url": "https://www.facebook.com/reel/1033957895940703",
+        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:١٥ ص",
         "verified": "live"
       },
       "links": [
@@ -58,13 +58,13 @@
         },
         {
           "label": "الريل",
-          "url": "https://www.facebook.com/reel/1478544103904097",
+          "url": "https://www.facebook.com/reel/1033957895940703",
           "verified": "live"
         }
       ],
       "blocked": [],
       "waiting": [],
-      "note": "مفيش بوست نزل على الصفحة النهاردة."
+      "note": ""
     },
     {
       "id": "instagram",
@@ -74,8 +74,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل + بوست على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dhiuz7ptkc6/",
-        "at_label": "٢٩ ديسمبر ٢٠٢٦ · ٨:٣٤ م",
+        "url": "https://www.instagram.com/studyx.eg/reel/DhlS2nVN84-/",
+        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ٨:٢٧ م",
         "verified": "live"
       },
       "links": [
@@ -85,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٣٤ م · إيربودز VANCL Pro 2 ANC",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dhiuz7ptkc6/",
+          "label": "ريل ٨:٢٧ م · إيربودز Galaxy Buds3 Pro",
+          "url": "https://www.instagram.com/studyx.eg/reel/DhlS2nVN84-/",
           "verified": "live"
         },
         {
-          "label": "بوست ٢:١٠ م · إيربودز SODA STS240",
-          "url": "https://www.instagram.com/studyx.eg/p/DhiC6CbtsOS/",
+          "label": "بوست ٢:٥٧ م · إيربودز Soundcore K20i",
+          "url": "https://www.instagram.com/studyx.eg/p/DhktC0RNUQN/",
           "verified": "live"
         }
       ],
@@ -106,9 +106,9 @@
       "does": "المتجر وصفحات المنتجات والعروض",
       "state": "نشط",
       "last": {
-        "title": "المتجر شغال: Study X — عدّة الجامعة من مكان واحد",
+        "title": "المتجر شغال: Study X — إكسسوارات موبايل للطلبة بتوصيل لكل المحافظات",
         "url": "https://studyx.studyx-eg.workers.dev",
-        "at_label": "٢٩ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -218,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ٢٩ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ٣٠ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٢٩ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
