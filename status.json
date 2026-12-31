@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-30T23:30:00+02:00",
-  "updated_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+  "updated": "2026-12-31T23:30:00+02:00",
+  "updated_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7725200466929356053",
-        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١٠:٤٣ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7725572313692785940",
+        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١٠:٤٦ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٤٣ م · هيدفون X-SCOOT XS-655",
-          "url": "https://www.tiktok.com/@study.x26/video/7725200466929356053",
+          "label": "فيديو ١٠:٤٦ م · هيدفون Cat Ear P47M",
+          "url": "https://www.tiktok.com/@study.x26/video/7725572313692785940",
           "verified": "live"
         },
         {
-          "label": "فيديو ٨:١٧ م · إيربودز Galaxy Buds3 Pro",
-          "url": "https://www.tiktok.com/@study.x26/video/7725162942655728916",
+          "label": "فيديو ٨:٢١ م · باور بانك Joyroom JR-W020",
+          "url": "https://www.tiktok.com/@study.x26/video/7725535077152738612",
           "verified": "live"
         }
       ],
@@ -46,8 +46,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل على الصفحة",
-        "url": "https://www.facebook.com/reel/1033957895940703",
-        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:١٥ ص",
+        "url": "https://www.facebook.com/reel/1810716737724664",
+        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣١ ص",
         "verified": "live"
       },
       "links": [
@@ -58,7 +58,7 @@
         },
         {
           "label": "الريل",
-          "url": "https://www.facebook.com/reel/1033957895940703",
+          "url": "https://www.facebook.com/reel/1810716737724664",
           "verified": "live"
         }
       ],
@@ -74,8 +74,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل + بوست على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/reel/DhlS2nVN84-/",
-        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ٨:٢٧ م",
+        "url": "https://www.instagram.com/studyx.eg/reel/Dhn4OOmNYgk/",
+        "at_label": "٣١ ديسمبر ٢٠٢٦ · ٨:٣٢ م",
         "verified": "live"
       },
       "links": [
@@ -85,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٢٧ م · إيربودز Galaxy Buds3 Pro",
-          "url": "https://www.instagram.com/studyx.eg/reel/DhlS2nVN84-/",
+          "label": "ريل ٨:٣٢ م · باور بانك Joyroom JR-W020",
+          "url": "https://www.instagram.com/studyx.eg/reel/Dhn4OOmNYgk/",
           "verified": "live"
         },
         {
-          "label": "بوست ٢:٥٧ م · إيربودز Soundcore K20i",
-          "url": "https://www.instagram.com/studyx.eg/p/DhktC0RNUQN/",
+          "label": "بوست ٢:١٤ م · هيدفون X-SCOOT XS-655",
+          "url": "https://www.instagram.com/studyx.eg/p/DhnMG9uNCGJ/",
           "verified": "live"
         }
       ],
@@ -106,9 +106,9 @@
       "does": "المتجر وصفحات المنتجات والعروض",
       "state": "نشط",
       "last": {
-        "title": "المتجر شغال: Study X — إكسسوارات موبايل للطلبة بتوصيل لكل المحافظات",
+        "title": "المتجر شغال: Study X — عدّة الجامعة من مكان واحد",
         "url": "https://studyx.studyx-eg.workers.dev",
-        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -218,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ٣٠ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ٣١ ديسمبر",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٣٠ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
