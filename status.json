@@ -2,8 +2,8 @@
   "schema": 1,
   "brand": "Study X",
   "tagline": "المقر الافتراضي · الشغل الحقيقي",
-  "updated": "2026-12-31T23:30:00+02:00",
-  "updated_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+  "updated": "2027-01-01T23:30:00+02:00",
+  "updated_label": "١ يناير ٢٠٢٧ · ١١:٣٠ م",
   "roles": [
     {
       "id": "tiktok",
@@ -13,8 +13,8 @@
       "state": "نشط",
       "last": {
         "title": "٢ فيديوهات نزلوا النهاردة",
-        "url": "https://www.tiktok.com/@study.x26/video/7725572313692785940",
-        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١٠:٤٦ م",
+        "url": "https://www.tiktok.com/@study.x26/video/7725949921433619733",
+        "at_label": "١ يناير ٢٠٢٧ · ١١:١١ م",
         "verified": "live"
       },
       "links": [
@@ -24,13 +24,13 @@
           "verified": "live"
         },
         {
-          "label": "فيديو ١٠:٤٦ م · هيدفون Cat Ear P47M",
-          "url": "https://www.tiktok.com/@study.x26/video/7725572313692785940",
+          "label": "فيديو ١١:١١ م · باور بانك Earldom 22.5W",
+          "url": "https://www.tiktok.com/@study.x26/video/7725949921433619733",
           "verified": "live"
         },
         {
-          "label": "فيديو ٨:٢١ م · باور بانك Joyroom JR-W020",
-          "url": "https://www.tiktok.com/@study.x26/video/7725535077152738612",
+          "label": "فيديو ٨:٣٢ م · هيدفون Samsung A17 Pro",
+          "url": "https://www.tiktok.com/@study.x26/video/7725909061908106517",
           "verified": "live"
         }
       ],
@@ -46,8 +46,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل على الصفحة",
-        "url": "https://www.facebook.com/reel/1810716737724664",
-        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣١ ص",
+        "url": "https://www.facebook.com/reel/1010630481841669",
+        "at_label": "١ يناير ٢٠٢٧ · ٤:٢١ م",
         "verified": "live"
       },
       "links": [
@@ -58,7 +58,7 @@
         },
         {
           "label": "الريل",
-          "url": "https://www.facebook.com/reel/1810716737724664",
+          "url": "https://www.facebook.com/reel/1010630481841669",
           "verified": "live"
         }
       ],
@@ -74,8 +74,8 @@
       "state": "نشط",
       "last": {
         "title": "ريل + بوست على الحساب",
-        "url": "https://www.instagram.com/studyx.eg/reel/Dhn4OOmNYgk/",
-        "at_label": "٣١ ديسمبر ٢٠٢٦ · ٨:٣٢ م",
+        "url": "https://www.instagram.com/studyx.eg/reel/Dhqca3BNQ74/",
+        "at_label": "١ يناير ٢٠٢٧ · ٨:٢٧ م",
         "verified": "live"
       },
       "links": [
@@ -85,13 +85,13 @@
           "verified": "live"
         },
         {
-          "label": "ريل ٨:٣٢ م · باور بانك Joyroom JR-W020",
-          "url": "https://www.instagram.com/studyx.eg/reel/Dhn4OOmNYgk/",
+          "label": "ريل ٨:٢٧ م · إيربودز Gold Shining PRO 2",
+          "url": "https://www.instagram.com/studyx.eg/reel/Dhqca3BNQ74/",
           "verified": "live"
         },
         {
-          "label": "بوست ٢:١٤ م · هيدفون X-SCOOT XS-655",
-          "url": "https://www.instagram.com/studyx.eg/p/DhnMG9uNCGJ/",
+          "label": "بوست ٢:٣٦ م · باور بانك Earldom 22.5W",
+          "url": "https://www.instagram.com/studyx.eg/p/Dhp0Os-NjIh/",
           "verified": "live"
         }
       ],
@@ -108,7 +108,7 @@
       "last": {
         "title": "المتجر شغال: Study X — عدّة الجامعة من مكان واحد",
         "url": "https://studyx.studyx-eg.workers.dev",
-        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+        "at_label": "١ يناير ٢٠٢٧ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
@@ -218,9 +218,9 @@
       "does": "أولويات الأسبوع ومتابعة أرقام الشغل",
       "state": "نشط",
       "last": {
-        "title": "المقر الافتراضي اتحدّث بشغل ٣١ ديسمبر",
+        "title": "المقر الافتراضي اتحدّث بشغل ١ يناير",
         "url": "https://yelfeky67-maker.github.io/studyx-hq/",
-        "at_label": "٣١ ديسمبر ٢٠٢٦ · ١١:٣٠ م",
+        "at_label": "١ يناير ٢٠٢٧ · ١١:٣٠ م",
         "verified": "live"
       },
       "links": [
